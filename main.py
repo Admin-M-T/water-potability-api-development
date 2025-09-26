@@ -7,7 +7,7 @@ app = FastAPI(
     title = "Water Potability Prediction",
     description = "Predicting water quality")
 
-with open("D:\MLOPS-PROJECT\DT-Water-Project\model.pkl","rb") as f:
+with open("model.pkl","rb") as f:
     model= pickle.load(f)
 
 # creating the first endpoint - landing page
@@ -36,3 +36,4 @@ def model_predict(water: Water):
         return "Water is consumable"
     else:
         return "Water is not consumable"
+
